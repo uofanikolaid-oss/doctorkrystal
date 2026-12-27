@@ -1,0 +1,10 @@
+{
+  "description": "Helps users explore and interact with the content provided, making key information easier to access and use.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
